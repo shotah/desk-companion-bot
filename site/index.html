@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TIM — Articulated Desktop AI Companion. 5-DOF MG90S mechanics, ESP32-S3 AMOLED face, Docker/MCP motion planning.">
+  <title>TIM — Articulated Desktop AI Companion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="#top">TIM</a>
+      <ul class="nav-links">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faces">Faces</a></li>
+        <li><a href="#kinematics">Kinematics</a></li>
+        <li><a href="#hardware">Hardware</a></li>
+      </ul>
+      <a class="nav-github" href="https://github.com/shotah/desk-companion-bot" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu-mobile" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav-mobile" id="nav-menu-mobile" hidden>
+      <a href="#gallery">Gallery</a>
+      <a href="#faces">Faces</a>
+      <a href="#kinematics">Kinematics</a>
+      <a href="#hardware">Hardware</a>
+      <a href="https://github.com/shotah/desk-companion-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Open hardware · 3D printable · ESP32-S3</p>
+        <h1 id="hero-title">TIM — Articulated Desktop AI Companion</h1>
+        <p class="hero-subtitle">
+          A 5-DOF desktop robot with an AMOLED “face,” built from parametric FreeCAD mechanics and driven by MG90S micro servos.
+          A Docker-hosted AI assistant plans motion and personality; the LilyGO T-Display S3 AMOLED runs real-time PWM, display, and Wi-Fi.
+        </p>
+        <ul class="spec-pills" aria-label="Key specifications">
+          <li>5-DOF MG90S</li>
+          <li>ESP32-S3 AMOLED 240×536</li>
+          <li>~212 mm Height</li>
+          <li>Ø120 mm No-Ballast Base</li>
+          <li>Single 5V USB-C</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#faces">Try Face Simulator</a>
+          <a class="btn btn-secondary" href="https://github.com/shotah/desk-companion-bot" target="_blank" rel="noopener noreferrer">View Repository</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <button type="button" class="hero-image-btn" data-lightbox-src="./renders/tim_hero_3q.png" data-lightbox-caption="Hero 3/4 Studio View">
+          <img src="./renders/tim_hero_3q.png" alt="TIM studio render — three-quarter view of the articulated desktop robot" width="1280" height="960" loading="eager">
+        </button>
+        <figcaption>Blender studio render · click to enlarge</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2 id="gallery-title">Mechanical Render Gallery</h2>
+          <p>Parametric FreeCAD assembly verified with <code>cad/verify.py</code>, rendered in Blender.</p>
+        </header>
+        <div class="gallery" data-gallery>
+          <div class="gallery-main">
+            <button type="button" class="gallery-main-btn" id="gallery-main-btn" data-lightbox-dynamic="gallery">
+              <img id="gallery-main-img" src="./renders/tim_hero_3q.png" alt="Hero 3/4 Studio View" width="1280" height="960">
+            </button>
+            <p class="gallery-caption" id="gallery-caption">Hero 3/4 Studio View</p>
+          </div>
+          <div class="gallery-thumbs" role="tablist" aria-label="Studio renders">
+            <button type="button" role="tab" class="gallery-thumb is-active" aria-selected="true" data-src="./renders/tim_hero_3q.png" data-caption="Hero 3/4 Studio View" data-alt="TIM hero three-quarter studio view">
+              <img src="./renders/tim_hero_3q.png" alt="" width="160" height="120" loading="lazy">
+            </button>
+            <button type="button" role="tab" class="gallery-thumb" aria-selected="false" data-src="./renders/tim_xray_cutaway.png" data-caption="X-Ray Cutaway — 5× MG90S servo stack, opposing pivots, Ø8.5 mm spine conduit" data-alt="X-ray cutaway showing internal servo stack">
+              <img src="./renders/tim_xray_cutaway.png" alt="" width="160" height="120" loading="lazy">
+            </button>
+            <button type="button" role="tab" class="gallery-thumb" aria-selected="false" data-src="./renders/tim_exploded.png" data-caption="Exploded Assembly — all printable parts from Ø120 mm base to head back cover" data-alt="Exploded view of TIM printable parts">
+              <img src="./renders/tim_exploded.png" alt="" width="160" height="120" loading="lazy">
+            </button>
+            <button type="button" role="tab" class="gallery-thumb" aria-selected="false" data-src="./renders/tim_fit_test.png" data-caption="Zero-Support Fit-Test Plate — MG90S pocket, horn, pivot pin &amp; LilyGO rail calibration" data-alt="Fit-test calibration plate render">
+              <img src="./renders/tim_fit_test.png" alt="" width="160" height="120" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faces" aria-labelledby="faces-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2 id="faces-title">Interactive AMOLED Face Simulator</h2>
+          <p>Live animated GIFs at <strong>536×240</strong> landscape — same paths baked into LittleFS as <code>firmware/data/gifs/{persona}_{theme}/{preset}.gif</code>.</p>
+        </header>
+
+        <div class="face-sim" data-face-sim>
+          <div class="face-bezel" aria-label="AMOLED display preview">
+            <div class="face-screen">
+              <img id="face-gif" src="./gifs/male_dark/neutral.gif" alt="AMOLED face animation for neutral preset" width="536" height="240">
+            </div>
+          </div>
+
+          <div class="face-controls">
+            <fieldset class="toggle-group">
+              <legend>Persona</legend>
+              <div class="toggle-row">
+                <button type="button" class="toggle-btn is-active" data-persona="male" aria-pressed="true">male</button>
+                <button type="button" class="toggle-btn" data-persona="female" aria-pressed="false">female</button>
+              </div>
+            </fieldset>
+            <fieldset class="toggle-group">
+              <legend>Theme</legend>
+              <div class="toggle-row">
+                <button type="button" class="toggle-btn is-active" data-theme="dark" aria-pressed="true">dark</button>
+                <button type="button" class="toggle-btn" data-theme="light" aria-pressed="false">light</button>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="preset-info" id="preset-info">
+            <h3 id="preset-label">Neutral</h3>
+            <p id="preset-desc">Rest pose — all five joints at 0°. AMOLED faces −Y toward the user.</p>
+            <p class="preset-angles" id="preset-angles"><strong>Peak joints:</strong> base 0°, lower Y 0°, pitch 0°, upper Y 0°, head 0°</p>
+          </div>
+
+          <div class="preset-grid" id="preset-grid" role="group" aria-label="Motion presets">
+            <!-- Populated by app.js from firmware presets -->
+          </div>
+        </div>
+
+        <div class="face-previews">
+          <h3 class="subheading">Face asset previews</h3>
+          <div class="preview-cards">
+            <button type="button" class="preview-card preview-card--wide" data-lightbox-src="./assets/faces/preview_contact_sheet.png" data-lightbox-caption="AMOLED face contact sheet — all presets × personas × themes">
+              <img src="./assets/faces/preview_contact_sheet.png" alt="Contact sheet of TIM AMOLED face variations" width="1874" height="616" loading="lazy">
+              <span>Contact sheet</span>
+            </button>
+            <button type="button" class="preview-card" data-lightbox-src="./assets/faces/preview_closeup.png" data-lightbox-caption="AMOLED face close-up detail">
+              <img src="./assets/faces/preview_closeup.png" alt="Close-up of TIM AMOLED eye rendering" width="1144" height="604" loading="lazy">
+              <span>Close-up</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kinematics" aria-labelledby="kinematics-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2 id="kinematics-title">5-DOF Kinematic Stack &amp; Architecture</h2>
+          <p>Right-handed frame: origin at base center, <strong>+Z</strong> up, <strong>−Y</strong> forward (AMOLED toward user). Continuous <strong>Ø8.5 mm</strong> spine conduit base → head.</p>
+        </header>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Servo kinematic map</caption>
+            <thead>
+              <tr>
+                <th scope="col">Servo</th>
+                <th scope="col">Joint</th>
+                <th scope="col">Axis</th>
+                <th scope="col">GPIO</th>
+                <th scope="col">Design travel</th>
+                <th scope="col">Role</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Base yaw</td>
+                <td><code>Z</code></td>
+                <td><code>10</code></td>
+                <td>±45°</td>
+                <td>Turn toward user / room</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Lower lateral</td>
+                <td><code>Y</code></td>
+                <td><code>11</code></td>
+                <td>±30°</td>
+                <td>Lean left/right (lower neck)</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Neck pitch</td>
+                <td><code>X</code></td>
+                <td><code>12</code></td>
+                <td>±30°</td>
+                <td>Bow forward / lean back</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Upper lateral</td>
+                <td><code>Y</code></td>
+                <td><code>13</code></td>
+                <td>±30°</td>
+                <td>Upper S-bend / smooth curve (parallel to Servo 2)</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Head yaw</td>
+                <td><code>Z</code></td>
+                <td><code>14</code></td>
+                <td>±55°</td>
+                <td>Head turn independent of base — <em>inverted behind cradle; PWM local in head</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note-callout">
+          <strong>Servo 5 routing:</strong> Mounted inverted inside the head behind <code>head_cradle</code>. Its lead stays in the head —
+          only <strong>four</strong> neck-routed PWM signals (Servos 1–4) plus 5 V/GND traverse the Ø8.5 mm conduit.
+          Set <code>invert: true</code> for <code>JOINT_HEAD_YAW</code> in firmware once upside-down.
+        </p>
+
+        <h3 class="subheading">Software stack</h3>
+        <div class="arch-diagram" role="img" aria-label="Three-layer architecture: Docker AI Assistant to ESP32-S3 to servos and AMOLED">
+          <div class="arch-layer arch-layer-top">
+            <span class="arch-label">Layer 1</span>
+            <strong>AI Assistant / MCP Server</strong>
+            <span class="arch-detail">Docker · motion &amp; expression planning</span>
+          </div>
+          <div class="arch-connector"><span>Wi-Fi / API</span></div>
+          <div class="arch-layer arch-layer-mid">
+            <span class="arch-label">Layer 2</span>
+            <strong>LilyGO T-Display S3 AMOLED</strong>
+            <span class="arch-detail">ESP32-S3R8 · RM67162 QSPI · GPIO 10–14 LEDC PWM</span>
+          </div>
+          <div class="arch-connector"><span>Direct LEDC PWM + common GND</span></div>
+          <div class="arch-layer arch-layer-bot">
+            <span class="arch-label">Layer 3</span>
+            <strong>5× MG90S + AMOLED Face</strong>
+            <span class="arch-detail">Brown GND · Red +5 V · Orange signal (JR)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="hardware" aria-labelledby="hardware-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2 id="hardware-title">Hardware, Wiring &amp; 3D Printing</h2>
+          <p>Single <strong>5 V 3–4 A USB-C</strong> desk supply into the Ø120 mm base rear notch — never stall five MG90S from laptop USB or the LilyGO regulator.</p>
+        </header>
+
+        <div class="hardware-grid">
+          <button type="button" class="hardware-photo" data-lightbox-src="./docs-assets/mg90s-servos.jpg" data-lightbox-caption="MG90S micro servos with metric ruler — on-hand verification batch">
+            <img src="./docs-assets/mg90s-servos.jpg" alt="Five MG90S micro servos with metric ruler for scale" width="715" height="952" loading="lazy">
+          </button>
+          <ul class="hardware-list">
+            <li><strong>Power:</strong> One 5 V 3–4 A USB-C PSU → base breakout (5.1 kΩ CC) → 5 V bus + <strong>1000 µF</strong> bulk cap across GND</li>
+            <li><strong>Ground:</strong> Common GND between PSU, all servos, and ESP32-S3 — required</li>
+            <li><strong>PWM:</strong> ESP32-S3 LEDC on GPIO <code>10–14</code> — no PCA9685 needed for v1</li>
+            <li><strong>Neck bundle:</strong> 22 AWG 5 V/GND trunk + four PWM signals (Servos 1–4); Servo 5 fully local in head</li>
+            <li><strong>Flash safety:</strong> Unplug base 5 V before head USB-C firmware flash to avoid dual rails</li>
+          </ul>
+        </div>
+
+        <h3 class="subheading">Bambu Studio plates</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">File</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>cad/out/3mf/tim_fit_test.3mf</code></td>
+                <td>Zero-support calibration — MG90S coupon, horn, pivot pin, LilyGO rail (<strong>103 × 70 × 28.4 mm</strong>)</td>
+              </tr>
+              <tr>
+                <td><code>cad/out/3mf/tim_all_parts_plate.3mf</code></td>
+                <td>Full 12-object build plate (<strong>211.6 × 212.3 × 48.0 mm</strong>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subheading">CLI commands</h3>
+        <pre class="code-block"><code># Fit-test plate (print before locking pockets)
+flatpak run --command=freecadcmd org.freecad.FreeCAD cad/build_fit_test.py
+
+# Parametric assembly + STL/STEP
+flatpak run --command=freecadcmd org.freecad.FreeCAD cad/build_tim.py
+
+# Solid &amp; interference checks
+flatpak run --command=freecadcmd org.freecad.FreeCAD cad/verify.py
+
+# Studio renders
+flatpak run org.blender.Blender --background --python blender/render_tim.py
+
+# Firmware &amp; face GIFs (Makefile)
+make build uploadfs faces-gifs</code></pre>
+
+        <h3 class="subheading">Documentation</h3>
+        <ul class="doc-links">
+          <li><a href="https://github.com/shotah/desk-companion-bot/blob/main/docs/wiring.md" target="_blank" rel="noopener noreferrer">docs/wiring.md</a> — power routing, BOM, spine diagram</li>
+          <li><a href="https://github.com/shotah/desk-companion-bot/blob/main/docs/hardware.md" target="_blank" rel="noopener noreferrer">docs/hardware.md</a> — dimensions, pinout, coordinates</li>
+          <li><a href="https://github.com/shotah/desk-companion-bot/blob/main/docs/brief.md" target="_blank" rel="noopener noreferrer">docs/brief.md</a> — design intent &amp; roadmap</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <a href="https://github.com/shotah/desk-companion-bot">github.com/shotah/desk-companion-bot</a>
+        · TIM — Articulated Desktop AI Companion
+      </p>
+      <p class="footer-credits">
+        Toolchain: <a href="https://www.freecad.org/" target="_blank" rel="noopener noreferrer">FreeCAD</a>,
+        <a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">Blender</a>,
+        <a href="https://platformio.org/" target="_blank" rel="noopener noreferrer">PlatformIO</a>
+      </p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel" role="document">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close (Esc)">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-prev" data-lightbox-prev aria-label="Previous image">&#10094;</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" data-lightbox-next aria-label="Next image">&#10095;</button>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

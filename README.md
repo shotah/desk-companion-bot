@@ -2,6 +2,25 @@
 
 TIM is a 5-DOF desktop robot with an AMOLED “face,” built from 3D-printed mechanics and driven by micro servos. A Docker-hosted AI assistant / MCP server plans motion and personality; a local **ESP32-S3** on a [LilyGO T-Display S3 AMOLED](https://lilygo.cc/products/t-display-s3-amoled) runs real-time PWM, display, and connectivity.
 
+**[Live showcase →](https://shotah.github.io/desk-companion-bot/)** — GitHub Pages gallery with studio renders, mechanical breakdowns, and AMOLED face variants.
+
+<table>
+<tr>
+<td valign="top" width="52%">
+
+TIM stacks **five MG90S** joints on a **Ø120 mm** base (~**212 mm** standing height), routes four neck PWM lines through an **Ø8.5 mm** spine conduit, and drives a **1.91″** AMOLED with on-device expression GIFs. Jump to [Architecture](#architecture), [Mechanical views](#mechanical-views), or [AMOLED expressions & firmware](#amoled-expressions--firmware).
+
+</td>
+<td align="center" width="48%">
+
+![TIM — hero 3/4 studio view](renders/tim_hero_3q.png)
+
+*Hero 3/4 view — parametric CAD + Blender studio pipeline*
+
+</td>
+</tr>
+</table>
+
 ## Architecture
 
 ```text
@@ -80,11 +99,50 @@ flatpak run org.blender.Blender --background --python "$PWD/blender/render_tim.p
 
 Regenerate after CAD changes via `cad/build_fit_test.py` / `cad/build_tim.py`.
 
-## Prototype preview
+## Mechanical views
 
-Hero render from the Blender pipeline (generated after `blender/render_tim.py`):
+Blender studio renders from the parametric assembly (`cad/build_tim.py` → `blender/render_tim.py`). More angles on the **[live showcase](https://shotah.github.io/desk-companion-bot/)**.
 
-![TIM studio render](renders/tim_hero_3q.png)
+<table>
+<tr>
+<td align="center" width="50%">
+
+![TIM — X-ray cutaway](renders/tim_xray_cutaway.png)
+
+**X-ray cutaway** — internal **5× MG90S** servo stack, opposing coaxial pivots, and **Ø8.5 mm** spine conduit for neck-routed PWM.
+
+</td>
+<td align="center" width="50%">
+
+![TIM — exploded assembly](renders/tim_exploded.png)
+
+**Exploded assembly** — base, turntable, three neck joints, head-yaw mount, cradle, shell, and back cover.
+
+</td>
+</tr>
+</table>
+
+## AMOLED expressions & firmware
+
+On-device UI uses animated **536×240** GIFs baked into LittleFS. Four visual variants (**Male/Female × Dark/Light**) across six core expressions — preview PNGs from `assets/faces/build_gifs.py`.
+
+![TIM — AMOLED face contact sheet](assets/faces/preview_contact_sheet.png)
+
+**Contact sheet** — **Male/Female × Dark/Light** variants across six expressions.
+
+<p align="center">
+  <img src="assets/faces/preview_closeup.png" alt="TIM — AMOLED expression close-up" width="720"/>
+</p>
+
+<p align="center"><strong>Close-up</strong> — animated expression frames on the 1.91″ AMOLED.</p>
+
+From the repo root (PlatformIO + face tooling):
+
+```bash
+make build          # Compile ESP32-S3 firmware
+make flash-all      # Flash firmware + LittleFS GIFs, then serial monitor
+make faces-preview  # Regenerate contact sheet & close-up PNGs
+```
 
 ## Roadmap
 
