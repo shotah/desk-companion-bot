@@ -1,0 +1,511 @@
+{
+  "project": "TIM \u2014 Articulated Desktop AI Companion",
+  "units": "mm",
+  "coordinate_system": {
+    "up": "+Z",
+    "forward": "-Y",
+    "robot_left": "+X"
+  },
+  "pose_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "overall_bbox": {
+    "xmin": -59.804,
+    "xmax": 59.804,
+    "ymin": -59.804,
+    "ymax": 59.791,
+    "zmin": 0.0,
+    "zmax": 212.0,
+    "size_x": 119.607,
+    "size_y": 119.595,
+    "size_z": 212.0
+  },
+  "base_diameter_mm": 120.0,
+  "head_landscape": true,
+  "head_center": [
+    0.0,
+    0.0,
+    188.0
+  ],
+  "display_center": [
+    0.0,
+    -28.0,
+    188.5
+  ],
+  "print_plate": {
+    "file": "3mf/tim_all_parts_plate.3mf",
+    "objects": [
+      "base_lower",
+      "base_turntable",
+      "head_shell",
+      "neck_lower_lateral",
+      "neck_mid_pitch",
+      "neck_upper_lateral",
+      "head_yaw_mount",
+      "head_cradle",
+      "head_back_cover",
+      "pivot_pin_2",
+      "pivot_pin_3",
+      "pivot_pin_4"
+    ],
+    "footprint_mm": [
+      240.58,
+      225.46
+    ]
+  },
+  "joints": [
+    {
+      "index": 1,
+      "name": "base_yaw",
+      "pivot": [
+        0.0,
+        0.0,
+        28.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_deg": [
+        -45.0,
+        45.0
+      ]
+    },
+    {
+      "index": 2,
+      "name": "lower_neck_lateral",
+      "pivot": [
+        0.0,
+        0.0,
+        56.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_deg": [
+        -30.0,
+        30.0
+      ]
+    },
+    {
+      "index": 3,
+      "name": "neck_pitch",
+      "pivot": [
+        0.0,
+        0.0,
+        95.5
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -30.0,
+        30.0
+      ]
+    },
+    {
+      "index": 4,
+      "name": "upper_neck_lateral",
+      "pivot": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_deg": [
+        -30.0,
+        30.0
+      ]
+    },
+    {
+      "index": 5,
+      "name": "head_yaw",
+      "pivot": [
+        0.0,
+        0.0,
+        162.6
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_deg": [
+        -55.0,
+        55.0
+      ]
+    }
+  ],
+  "parts": {
+    "base_lower": {
+      "group": "01_Base",
+      "link_index": 0,
+      "volume_mm3": 116397.651,
+      "valid": true,
+      "bbox": {
+        "xmin": -59.804,
+        "xmax": 59.804,
+        "ymin": -59.804,
+        "ymax": 59.791,
+        "zmin": 0.0,
+        "zmax": 32.5
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stl": "stl/base_lower.stl",
+      "3mf": "3mf/base_lower.3mf"
+    },
+    "base_turntable": {
+      "group": "01_Base",
+      "link_index": 1,
+      "volume_mm3": 63493.744,
+      "valid": true,
+      "bbox": {
+        "xmin": -46.951,
+        "xmax": 47.0,
+        "ymin": -46.988,
+        "ymax": 46.988,
+        "zmin": 29.4,
+        "zmax": 73.785
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        42.0
+      ],
+      "stl": "stl/base_turntable.stl",
+      "3mf": "3mf/base_turntable.3mf"
+    },
+    "neck_lower_lateral": {
+      "group": "02_Neck",
+      "link_index": 2,
+      "volume_mm3": 35642.3,
+      "valid": true,
+      "bbox": {
+        "xmin": -22.5,
+        "xmax": 22.5,
+        "ymin": -22.5,
+        "ymax": 22.486,
+        "zmin": 43.0,
+        "zmax": 113.285
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        88.0
+      ],
+      "stl": "stl/neck_lower_lateral.stl",
+      "3mf": "3mf/neck_lower_lateral.3mf"
+    },
+    "neck_mid_pitch": {
+      "group": "02_Neck",
+      "link_index": 3,
+      "volume_mm3": 35152.936,
+      "valid": true,
+      "bbox": {
+        "xmin": -22.4,
+        "xmax": 22.0,
+        "ymin": -22.0,
+        "ymax": 22.0,
+        "zmin": 82.5,
+        "zmax": 152.785
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        134.0
+      ],
+      "stl": "stl/neck_mid_pitch.stl",
+      "3mf": "3mf/neck_mid_pitch.3mf"
+    },
+    "neck_upper_lateral": {
+      "group": "02_Neck",
+      "link_index": 4,
+      "volume_mm3": 25110.555,
+      "valid": true,
+      "bbox": {
+        "xmin": -25.17,
+        "xmax": 25.2,
+        "ymin": -25.2,
+        "ymax": 25.173,
+        "zmin": 122.0,
+        "zmax": 162.0
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "stl": "stl/neck_upper_lateral.stl",
+      "3mf": "3mf/neck_upper_lateral.3mf"
+    },
+    "head_yaw_mount": {
+      "group": "03_Head",
+      "link_index": 5,
+      "volume_mm3": 9614.303,
+      "valid": true,
+      "bbox": {
+        "xmin": -25.0,
+        "xmax": 25.0,
+        "ymin": -24.997,
+        "ymax": 24.997,
+        "zmin": 159.0,
+        "zmax": 182.0
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        212.0
+      ],
+      "stl": "stl/head_yaw_mount.stl",
+      "3mf": "3mf/head_yaw_mount.3mf"
+    },
+    "head_shell": {
+      "group": "03_Head",
+      "link_index": 5,
+      "volume_mm3": 40715.329,
+      "valid": true,
+      "bbox": {
+        "xmin": -40.0,
+        "xmax": 40.0,
+        "ymin": -28.0,
+        "ymax": 28.0,
+        "zmin": 164.0,
+        "zmax": 212.0
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        272.0
+      ],
+      "stl": "stl/head_shell.stl",
+      "3mf": "3mf/head_shell.3mf"
+    },
+    "head_cradle": {
+      "group": "03_Head",
+      "link_index": 5,
+      "volume_mm3": 9874.187,
+      "valid": true,
+      "bbox": {
+        "xmin": -36.4,
+        "xmax": 36.4,
+        "ymin": -23.25,
+        "ymax": -10.1,
+        "zmin": 172.8,
+        "zmax": 204.2
+      },
+      "exploded_offset": [
+        0.0,
+        50.0,
+        272.0
+      ],
+      "stl": "stl/head_cradle.stl",
+      "3mf": "3mf/head_cradle.3mf"
+    },
+    "head_back_cover": {
+      "group": "03_Head",
+      "link_index": 5,
+      "volume_mm3": 4900.303,
+      "valid": true,
+      "bbox": {
+        "xmin": -29.9,
+        "xmax": 29.9,
+        "ymin": 25.5,
+        "ymax": 28.0,
+        "zmin": 171.1,
+        "zmax": 204.9
+      },
+      "exploded_offset": [
+        0.0,
+        76.0,
+        272.0
+      ],
+      "stl": "stl/head_back_cover.stl",
+      "3mf": "3mf/head_back_cover.3mf"
+    },
+    "pivot_pins": {
+      "group": "02_Neck",
+      "link_index": -1,
+      "volume_mm3": 708.075,
+      "valid": true,
+      "bbox": {
+        "xmin": -22.3,
+        "xmax": 4.499,
+        "ymin": -22.3,
+        "ymax": 4.499,
+        "zmin": 51.506,
+        "zmax": 139.5
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "stl": "stl/pivot_pins.stl",
+      "3mf": "3mf/pivot_pins.3mf"
+    },
+    "servo_1_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": -1,
+      "volume_mm3": 7196.652,
+      "valid": true,
+      "bbox": {
+        "xmin": -6.2,
+        "xmax": 6.2,
+        "ymin": -17.798,
+        "ymax": 21.65,
+        "zmin": 3.1,
+        "zmax": 31.5
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "stl": "stl/servo_1_ref.stl",
+      "3mf": null
+    },
+    "servo_2_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": -1,
+      "volume_mm3": 7196.652,
+      "valid": true,
+      "bbox": {
+        "xmin": -6.2,
+        "xmax": 6.2,
+        "ymin": -10.9,
+        "ymax": 17.5,
+        "zmin": 34.35,
+        "zmax": 73.798
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        62.0
+      ],
+      "stl": "stl/servo_2_ref.stl",
+      "3mf": null
+    },
+    "servo_3_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": -1,
+      "volume_mm3": 7196.652,
+      "valid": true,
+      "bbox": {
+        "xmin": -10.9,
+        "xmax": 17.5,
+        "ymin": -6.2,
+        "ymax": 6.2,
+        "zmin": 73.85,
+        "zmax": 113.298
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "stl": "stl/servo_3_ref.stl",
+      "3mf": null
+    },
+    "servo_4_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": -1,
+      "volume_mm3": 7196.652,
+      "valid": true,
+      "bbox": {
+        "xmin": -6.2,
+        "xmax": 6.2,
+        "ymin": -10.9,
+        "ymax": 17.5,
+        "zmin": 113.35,
+        "zmax": 152.798
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        154.0
+      ],
+      "stl": "stl/servo_4_ref.stl",
+      "3mf": null
+    },
+    "servo_5_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": 5,
+      "volume_mm3": 7196.652,
+      "valid": true,
+      "bbox": {
+        "xmin": -17.798,
+        "xmax": 21.65,
+        "ymin": -6.2,
+        "ymax": 6.2,
+        "zmin": 159.1,
+        "zmax": 187.5
+      },
+      "exploded_offset": [
+        0.0,
+        0.0,
+        244.0
+      ],
+      "stl": "stl/servo_5_ref.stl",
+      "3mf": null
+    },
+    "lilygo_pcb_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": 5,
+      "volume_mm3": 15356.7,
+      "valid": true,
+      "bbox": {
+        "xmin": -31.8,
+        "xmax": 30.0,
+        "ymin": -23.05,
+        "ymax": -13.05,
+        "zmin": 175.75,
+        "zmax": 201.25
+      },
+      "exploded_offset": [
+        0.0,
+        26.0,
+        272.0
+      ],
+      "stl": "stl/lilygo_pcb_ref.stl",
+      "3mf": null
+    },
+    "amoled_glass_ref": {
+      "group": "04_Hardware_Ref",
+      "link_index": 5,
+      "volume_mm3": 1943.241,
+      "valid": true,
+      "bbox": {
+        "xmin": -25.66,
+        "xmax": 25.66,
+        "ymin": -24.9,
+        "ymax": -23.15,
+        "zmin": 177.3,
+        "zmax": 199.7
+      },
+      "exploded_offset": [
+        0.0,
+        -24.0,
+        272.0
+      ],
+      "stl": "stl/amoled_glass_ref.stl",
+      "3mf": null
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.pio/build/lilygo-t-display-s3-amoled-v2/FrameworkArduino/MD5Builder.cpp.o: \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/MD5Builder.cpp \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/HEXBuilder.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/WString.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/pgmspace.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/newlib/platform_include/ctype.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/Stream.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/Print.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/newlib/platform_include/stdio.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/WString.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/Printable.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/MD5Builder.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_system/include/esp_system.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_common/include/esp_err.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_common/include/esp_compiler.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_common/include/esp_attr.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_common/include/esp_bit_defs.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_common/include/esp_idf_version.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/esp_rom/include/esp_rom_md5.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32/cores/esp32/HashBuilder.h

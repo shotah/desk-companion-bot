@@ -1,0 +1,40 @@
+---
+description: Enforce Gemini 4 Neon+ for all 3D modeling, CAD, and Blender; forbid Grok, Composer, and AI image generation for visual assets
+alwaysApply: true
+---
+
+# CAD & 3D model generation
+
+## Model requirement
+
+Any 3D modeling, FreeCAD script generation, Blender scene/render work, or STL/STEP geometry **MUST** use **Gemini 4 Neon** or newer (`gemini-4-neon-high`, `gemini-4-neon-medium`, `gemini-4-neon-xhigh`, …).
+
+**NEVER** use Grok (`grok-*`) or Composer (`composer-*`) for 3D geometry — they do not reliably author valid B-rep solids.
+
+```text
+# ❌ BAD — Composer edits build_tim.py
+Task composer-2.5-fast "Add the head yaw joint to FreeCAD"
+
+# ✅ GOOD — Neon owns geometry
+Task generalPurpose model=gemini-4-neon-high
+  "Edit cad/build_tim.py: add head yaw collar. Run verify.py."
+```
+
+## No AI image generation
+
+**NEVER** use `GenerateImage` / Google Nano Banana for robot concepts, mechanical illustrations, or “hero” renders.
+
+Build real dimensional geometry in FreeCAD (`cad/build_tim.py`), verify with `cad/verify.py`, render in Blender (`blender/render_tim.py`).
+
+```text
+# ❌ BAD
+GenerateImage "friendly desktop robot with AMOLED eyes"
+
+# ✅ GOOD
+flatpak run --command=freecadcmd org.freecad.FreeCAD cad/build_tim.py
+flatpak run org.blender.Blender --background --python "$PWD/blender/render_tim.py"
+```
+
+## Delegation
+
+When delegating CAD or Blender work via `Task`, pass an explicit `gemini-4-neon-*` model slug. Docs, firmware boilerplate, and config may use faster models.

@@ -1,0 +1,154 @@
+{
+  "project": "TIM \u2014 Hardware Fit Test Plate",
+  "units": "mm",
+  "plate_3mf": "3mf/tim_fit_test.3mf",
+  "retest_3mf": "3mf/tim_servo_pocket_retest.3mf",
+  "fcstd": "tim_fit_test.FCStd",
+  "plate_footprint_mm": [
+    103.0,
+    85.49
+  ],
+  "total_solid_volume_mm3": 53424.27,
+  "estimated_pla_grams_45pct_eff": 29.8,
+  "standalone_retest": {
+    "name": "fit_servo_pocket_retest",
+    "3mf": "3mf/tim_servo_pocket_retest.3mf",
+    "stl": "stl/fit_test/fit_servo_pocket_retest.stl",
+    "volume_mm3": 15270.47,
+    "estimated_pla_grams": 8.5,
+    "size_mm": [
+      50.0,
+      21.0,
+      21.85
+    ],
+    "bbox": {
+      "xmin": -25.0,
+      "xmax": 25.0,
+      "ymin": -10.5,
+      "ymax": 10.5,
+      "zmin": 0.0,
+      "zmax": 21.85
+    }
+  },
+  "dot_legend": {
+    "fit_mg90s_pocket_block": {
+      "1_dot": "+0.35 mm clearance (TIM nominal) \u2014 100%-flush 10.5x14 mm JR archway + full-height 6.4 mm drop-in wire slot",
+      "2_dots": "+0.20 mm clearance (snug comparison) \u2014 100%-flush 10.5x14 mm JR archway + full-height 6.4 mm drop-in wire slot",
+      "height_steps_mm": [
+        18.5,
+        24.9,
+        28.4
+      ]
+    },
+    "fit_servo_pocket_retest": "Standalone +0.35 mm MG90S drop-in pocket retest (~8 min print, 100%-flush JR archway + full-height side-wire slot)",
+    "fit_mg90s_horn_gauge": {
+      "1_dot": "+0.20 mm horn pocket clearance (TIM nominal \u2014 verified on Bambu print)",
+      "2_dots": "+0.35 mm horn pocket clearance",
+      "3_dots": "+0.50 mm horn pocket clearance"
+    },
+    "fit_pivot_pin_gauge": {
+      "1_dot": "\u00d86.30 mm (+0.15 mm anchor fit \u2014 verified on Bambu print)",
+      "2_dots": "\u00d86.50 mm (+0.25 mm TIM running fit)",
+      "3_dots": "\u00d86.70 mm (+0.35 mm loose fit)"
+    },
+    "fit_pivot_pin_sample": "Exact \u00d86.0 mm TIM coaxial pivot pin (\u00d89.0 mm head on Z = 0)",
+    "fit_lilygo_rail_slice": "14 mm U-channel slice of head_cradle (25.5 x 10.0 mm PCB + 0.35 mm clearance)"
+  },
+  "parts": {
+    "fit_mg90s_pocket_block": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 31983.14,
+      "size_mm": [
+        40.0,
+        54.0,
+        28.4
+      ],
+      "bbox": {
+        "xmin": -51.5,
+        "xmax": -11.5,
+        "ymin": -42.747,
+        "ymax": 11.253,
+        "zmin": 0.0,
+        "zmax": 28.4
+      },
+      "stl": "stl/fit_test/fit_mg90s_pocket_block.stl"
+    },
+    "fit_mg90s_horn_gauge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11862.85,
+      "size_mm": [
+        28.0,
+        68.0,
+        7.0
+      ],
+      "bbox": {
+        "xmin": -3.0,
+        "xmax": 25.0,
+        "ymin": -42.747,
+        "ymax": 25.253,
+        "zmin": 0.0,
+        "zmax": 7.0
+      },
+      "stl": "stl/fit_test/fit_mg90s_horn_gauge.stl"
+    },
+    "fit_pivot_pin_gauge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7431.25,
+      "size_mm": [
+        18.0,
+        48.0,
+        10.0
+      ],
+      "bbox": {
+        "xmin": 33.5,
+        "xmax": 51.5,
+        "ymin": -42.747,
+        "ymax": 5.253,
+        "zmin": 0.0,
+        "zmax": 10.0
+      },
+      "stl": "stl/fit_test/fit_pivot_pin_gauge.stl"
+    },
+    "fit_lilygo_rail_slice": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1911.0,
+      "size_mm": [
+        31.4,
+        13.15,
+        14.0
+      ],
+      "bbox": {
+        "xmin": -51.5,
+        "xmax": -20.1,
+        "ymin": 19.753,
+        "ymax": 32.903,
+        "zmin": 0.0,
+        "zmax": 14.0
+      },
+      "stl": "stl/fit_test/fit_lilygo_rail_slice.stl"
+    },
+    "fit_pivot_pin_sample": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 236.02,
+      "size_mm": [
+        9.0,
+        8.99,
+        7.1
+      ],
+      "bbox": {
+        "xmin": -11.6,
+        "xmax": -2.603,
+        "ymin": 33.753,
+        "ymax": 42.747,
+        "zmin": 0.0,
+        "zmax": 7.1
+      },
+      "stl": "stl/fit_test/fit_pivot_pin_sample.stl"
+    }
+  }
+}

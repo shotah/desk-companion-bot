@@ -1,0 +1,20 @@
+.pio/build/lilygo-t-display-s3-amoled-v2/libeab/SensorLib/bosch/BoschSensorUtils.cpp.o: \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/BoschSensorUtils.cpp \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/../SensorBuildOpt.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/../SensorBuildOptUser.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhi3.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhi3_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhi3_multi_tap.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhi3.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhi3_multi_tap_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_klio.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_klio_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_swim.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_swim_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_bsec.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_head_tracker.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi260x/bhy2_head_tracker_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/BoschSensorUtils.hpp

@@ -1,0 +1,24 @@
+.pio/build/lilygo-t-display-s3-amoled-v2/libeab/SensorLib/bosch/bhi36x/bhi360_bsx_algo_param.c.o: \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_bsx_algo_param.c \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../../SensorBuildOpt.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../../SensorBuildOptUser.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_bsx_algo_param.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_bsx_algo_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../bhi260x/bhy2.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../bhi260x/bhy2_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_hif.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_system_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_activity_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_bsec_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_head_orientation_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_multi_tap_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_event_data.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_event_data_defs.h \
+ /home/deck/.platformio/packages/framework-arduinoespressif32-libs/esp32s3/include/newlib/platform_include/stdio.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_phy_sensor_ctrl_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_virtual_sensor_conf_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/bhi360_virtual_sensor_info_param_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../bhi260x/bhy2_defs.h \
+ .pio/libdeps/lilygo-t-display-s3-amoled-v2/SensorLib/src/bosch/bhi36x/../bhi260x/bhy2_hif.h
